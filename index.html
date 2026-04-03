@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjai B | Java Full Stack Developer</title>
+    <meta name="description"
+        content="Portfolio of Sanjai B — Java Full Stack Developer and AI Engineer. Fresher, Chennai.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- PRO FEATURES: OVERLAYS & CURSOR -->
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+    <div class="noise"></div>
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+    <div id="toast-container" class="toast-container"></div>
+    
+    <!-- ROAMING AVATAR -->
+    <img id="roaming-avatar" class="roaming-avatar" src="image collection/hero-removebg-preview.png" alt="Sanjai Avatar">
+
+    <!-- FIXED ELEMENTS -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="#hero" class="home-link">Sanjai B</a></div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#achievements">Achievements</a>
+                <a href="#contact">Contact</a>
+                <a class="nav-icon" href="https://linkedin.com/in/sanjaib2207" target="_blank" rel="noreferrer"
+                    title="LinkedIn">
+                    <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+            </div>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="left-sidebar">
+        <a href="https://linkedin.com/in/sanjaib2207" target="_blank" rel="noreferrer" title="LinkedIn">
+            <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+        </a>
+        <a href="https://github.com/sanjaib2207" target="_blank" rel="noreferrer" title="GitHub">
+            <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none">
+                <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                </path>
+            </svg>
+        </a>
+        <a href="mailto:sanjaib0522@gmail.com" title="Email">
+            <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+        </a>
+    </div>
+
+    <div id="scroll-progress-bar-container">
+        <div id="scroll-progress"></div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="section full-screen">
+            <div class="hero-content">
+                <h1 class="hero-title fade-up-1" id="hacker-name" data-value="Sanjai. B">Sanjai<span class="red-accent">.</span> B</h1>
+                <h2 class="hero-subtitle fade-up-2">Java Full Stack Developer</h2>
+                <p class="hero-tagline fade-up-3">"Building intelligent systems. Writing clean code. Solving real
+                    problems."</p>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section">
+            <div class="container fade-in">
+                <div class="about-grid">
+                    <div class="about-image-container">
+                        <img src="image collection/about-removebg-preview.png" alt="Sanjai" class="about-img">
+                    </div>
+                    <h2 class="section-title about-section-title">About Me<span class="red-accent">.</span></h2>
+                    <div class="about-text">
+                        <p>"I am a passionate and performance driven Software Developer with a strong foundation in
+                            Artificial Intelligence, Data Science, and Full Stack Java Development. Currently pursuing
+                            B.Tech in AI & Data Science at St. Joseph College of Engineering, Chennai (Batch 2026) with
+                            a CGPA of 8.49. I specialize in backend engineering designing scalable REST APIs,
+                            microservices architectures, and AI integrated backend systems using Java, Spring Boot, and
+                            Python. I thrive at the intersection of intelligent systems and enterprise software, writing
+                            clean, efficient, and production-ready code that solves real world problems. Beyond
+                            technology, I am a proven communicator, a dynamic public speaker, and a natural leader
+                            qualities that amplify my impact as an engineer and teammate. I am actively seeking high
+                            impact fresher roles as a Java Developer or Full Stack Developer in Chennai and Bangalore."
+                        </p>
+                    </div>
+                    <div class="stats-container">
+                        <div class="stat-box">
+                            <h3>5+</h3>
+                            <p>Internships & Training Programs</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>5+</h3>
+                            <p>Real-World Projects Built</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section id="education" class="section">
+            <div class="container fade-in">
+                <h2 class="section-title">Education<span class="red-accent">.</span></h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-org">St. Joseph College of Engineering, Chennai</h3>
+                            <p class="timeline-qual">B.Tech — Artificial Intelligence & Data Science</p>
+                            <div class="timeline-meta">
+                                <span class="timeline-score red-text">CGPA: 8.49</span>
+                                <span class="timeline-year">2022 – 2026</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-org">Nirmala Metric Hr. Sec. School</h3>
+                            <p class="timeline-qual">HSC (Class XII)</p>
+                            <div class="timeline-meta">
+                                <span class="timeline-score red-text">75%</span>
+                                <span class="timeline-year">2021 – 2022</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-org">Nirmala Metric Hr. Sec. School</h3>
+                            <p class="timeline-qual">SSLC (Class X)</p>
+                            <div class="timeline-meta">
+                                <span class="timeline-score red-text">75%</span>
+                                <span class="timeline-year">2019 – 2020</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="section">
+            <div class="container fade-in">
+                <h2 class="section-title">Experience<span class="red-accent">.</span></h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-org">QSpiders</h3>
+                            <p class="timeline-role red-text">JAVA FULL STACK TRAINEE</p>
+                            <p class="timeline-time">January 2026 — Present | Chennai</p>
+                            <p class="timeline-desc">Undergoing intensive Java Full Stack training covering Core Java,
+                                Advanced Java (JDBC, Servlets, JSP), Manual Testing, and Automation Testing with
+                                Selenium. Gained hands-on experience in test case design, bug reporting, SDLC
+                                management, and applying best practices across enterprise software development
+                                workflows.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-org">Centre for Apple Technologies, RIT</h3>
+                            <p class="timeline-role red-text">AI INTERN</p>
+                            <p class="timeline-time">July 2025 | Chennai</p>
+                            <p class="timeline-desc">Developed Docsify an NLP based intelligent document summarization
+                                system with backend processing and REST API integration. Maintained technical
+                                documentation and communicated project status across all SDLC phases. Applied best
+                                practices in API testing, system validation, and SOPs for backend development.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-org">CreatiVerse</h3>
+                            <p class="timeline-role red-text">DATA ANALYTICS INTERN</p>
+                            <p class="timeline-time">August 2024 – September 2024 | Chennai</p>
+                            <p class="timeline-desc">Executed Python based data processing and analytics projects using
+                                Pandas, NumPy, and Matplotlib. Applied mathematics and statistics to generate actionable
+                                insights from structured datasets and communicated findings to the team.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-org">Arttifai Tech</h3>
+                            <p class="timeline-role red-text">PYTHON DEVELOPER INTERN</p>
+                            <p class="timeline-time">June 2025 – July 2025 | Chennai</p>
+                            <p class="timeline-desc">Developed Python applications and backend logic while strengthening
+                                problem-solving skills through real world software development tasks. Executed debugging
+                                activities and contributed to live development workflows.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section">
+            <div class="container fade-in">
+                <h2 class="section-title">Projects<span class="red-accent">.</span></h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-num">01</div>
+                        <h3 class="project-title">AI-Powered Harassment Detection System</h3>
+                        <div class="description">
+                            <p>Built an AI powered CCTV monitoring system using Python, OpenCV, TensorFlow, and deep
+                                learning models (CNN/YOLO) to detect harassment and violent behavior in real time.
+                                Implemented video frame processing, activity detection algorithms, and automated SOS
+                                alerts with GPS location sharing for faster emergency response. Applied mathematics and
+                                statistics for model tuning and coordinated real time performance monitoring.</p>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">OpenCV</span>
+                            <span class="tag">TensorFlow</span>
+                            <span class="tag">CNN</span>
+                            <span class="tag">YOLO</span>
+                            <span class="tag">Deep Learning</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-num">02</div>
+                        <h3 class="project-title">Microservices Online Learning Platform</h3>
+                        <div class="description">
+                            <p>Developed a production grade microservices based online learning platform using Java
+                                Spring Boot and Spring Cloud. Architected services for authentication, user management,
+                                course management, and enrollment. Implemented JWT authentication, API Gateway routing,
+                                Eureka service discovery, software testing & validation, and full technical
+                                documentation across the entire SDLC.</p>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">Spring Cloud</span>
+                            <span class="tag">JWT</span>
+                            <span class="tag">API Gateway</span>
+                            <span class="tag">Eureka</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-num">03</div>
+                        <h3 class="project-title">Full-Stack User Management System</h3>
+                        <div class="description">
+                            <p>Developed, tested, and debugged a complete full stack User Management System using Spring
+                                Boot (backend), Angular (frontend), and PostgreSQL (database). Executed RESTful API CRUD
+                                operations, performed Postman API testing, maintained technical documentation, and
+                                applied best practices and SOPs for backend business logic implementation.</p>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">Angular</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">REST API</span>
+                            <span class="tag">Postman</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-num">04</div>
+                        <h3 class="project-title">Docsify — AI Document Summarizer</h3>
+                        <div class="description">
+                            <p>Built an AI driven intelligent web platform for document summarization and visual
+                                explanation using Natural Language Processing, React (frontend), Flask APIs (backend),
+                                and GPT models. Designed to simplify complex technical and academic content into
+                                structured, easy to understand summaries with visual context bridging the gap between
+                                raw documents and human comprehension.</p>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag">NLP</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">GPT Models</span>
+                            <span class="tag">Python</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-num">05</div>
+                        <h3 class="project-title">Jarvis AI Bot — Voice Assistant</h3>
+                        <div class="description">
+                            <p>Developed 'Jarvis AI Bot' a Python powered intelligent virtual voice assistant using
+                                Speech Recognition, pyttsx3 (text-to-speech), and NLP libraries. Engineered to automate
+                                desktop operations and web tasks through natural voice commands, demonstrating applied
+                                AI, automation capabilities, and human-computer interaction design.</p>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Speech Rec</span>
+                            <span class="tag">pyttsx3</span>
+                            <span class="tag">NLP</span>
+                            <span class="tag">Automation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section">
+            <div class="container fade-in">
+                <h2 class="section-title">Skills<span class="red-accent">.</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-group">
+                        <h3 class="skill-category">Programming Languages</h3>
+                        <div class="skill-pills">
+                            <span class="pill">Java</span>
+                            <span class="pill">Python</span>
+                            <span class="pill">SQL</span>
+                            <span class="pill">Prompt Engineering</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3 class="skill-category">Backend Development</h3>
+                        <div class="skill-pills">
+                            <span class="pill">Spring Framework</span>
+                            <span class="pill">Spring Boot</span>
+                            <span class="pill">REST API Development</span>
+                            <span class="pill">Microservices Architecture</span>
+                            <span class="pill">JWT Authentication</span>
+                            <span class="pill">API Gateway</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3 class="skill-category">Database & API Tools</h3>
+                        <div class="skill-pills">
+                            <span class="pill">PostgreSQL</span>
+                            <span class="pill">Oracle SQL</span>
+                            <span class="pill">Postman</span>
+                            <span class="pill">API Testing</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3 class="skill-category">Developer Tools</h3>
+                        <div class="skill-pills">
+                            <span class="pill">Git</span>
+                            <span class="pill">GitHub</span>
+                            <span class="pill">VS Code</span>
+                            <span class="pill">Power BI</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3 class="skill-category">Testing & SDLC</h3>
+                        <div class="skill-pills">
+                            <span class="pill">Manual Testing</span>
+                            <span class="pill">Automation Testing (Selenium)</span>
+                            <span class="pill">Software Testing & Validation</span>
+                            <span class="pill">Bug Fixing & Debugging</span>
+                            <span class="pill">SDLC Management</span>
+                            <span class="pill">Test Case Design</span>
+                            <span class="pill">Technical Documentation</span>
+                            <span class="pill">SOP Implementation</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3 class="skill-category">Core Strengths</h3>
+                        <div class="skill-pills">
+                            <span class="pill">OOP</span>
+                            <span class="pill">Data Structures & Algorithms</span>
+                            <span class="pill">DBMS</span>
+                            <span class="pill">Problem Solving</span>
+                            <span class="pill">Public Speaking</span>
+                            <span class="pill">Team Collaboration</span>
+                            <span class="pill">Cross-functional Communication</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS SECTION -->
+        <section id="certifications" class="section">
+            <div class="container fade-in">
+                <h2 class="section-title">Certifications<span class="red-accent">.</span></h2>
+                <div class="cert-layout">
+                    <!-- Left Column -->
+                    <div class="cert-column">
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" stroke="#D10000" stroke-width="2" fill="none">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <h3 class="cert-org">CreatiVerse</h3>
+                            <p class="cert-title">Data Analytics in Python</p>
+                        </div>
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" stroke="#D10000" stroke-width="2" fill="none">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <h3 class="cert-org">Arttifai Tech</h3>
+                            <p class="cert-title">Python Programming</p>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Middle Column -->
+                    <div class="cert-middle">
+                        <img src="image collection/certifications-removebg-preview.png" alt="Certifications" class="cert-img">
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="cert-column">
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" stroke="#D10000" stroke-width="2" fill="none">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <h3 class="cert-org">LinkedIn Learning</h3>
+                            <p class="cert-title">Master Class: Artificial Intelligence Tools</p>
+                        </div>
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" stroke="#D10000" stroke-width="2" fill="none">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <h3 class="cert-org">Imarticus Learning</h3>
+                            <p class="cert-title">Hands on Workshop on Full Stack Development - Node.JS</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS SECTION -->
+        <section id="achievements" class="section">
+            <div class="container fade-in">
+                <h2 class="section-title">Achievements<span class="red-accent">.</span></h2>
+                <div class="achievements-container">
+                    <div class="achievement-card">
+                        <div class="ach-icon">🏆</div>
+                        <h3 class="ach-title">First Place — Zephyr Symposium 2024, Madha Engineering College</h3>
+                        <p class="ach-detail">Spearheaded an award-winning AI and ML research project at Zephyr
+                            Symposium 2024, engineering an innovative <strong>voice and image recognition-powered
+                                intelligent calculator</strong> that redefined human-computer interaction using
+                            cutting-edge artificial intelligence. Pioneered the design and development of a multimodal
+                            calculator integrating voice recognition and computer vision algorithms — demonstrating
+                            advanced applied machine learning capabilities. Presented to a panel of industry experts,
+                            showcasing deep technical expertise in ML model integration, NLP, and image recognition.
+                            Secured <strong>First Place recognition and a cash prize of ₹2,000</strong> in a competitive
+                            academic environment.</p>
+                        <div class="tech-tags">
+                            <span class="tag">AI/ML</span>
+                            <span class="tag">Computer Vision</span>
+                            <span class="tag">NLP</span>
+                            <span class="tag">First Place</span>
+                            <span class="tag">₹2,000 Prize</span>
+                        </div>
+                    </div>
+
+                    <div class="achievement-card">
+                        <div class="ach-icon">🎤</div>
+                        <h3 class="ach-title">Master of Ceremonies — 15+ Events | Best MC Award 2K25</h3>
+                        <p class="ach-detail">Commanded the stage as Master of Ceremonies for <strong>15+ collegiate
+                                events</strong> and served as the official MC for a <strong>prestigious corporate IT
+                                company event</strong> — consistently delivering high-energy, confident, and articulate
+                            performances that captivated large audiences. Demonstrated exceptional stage presence,
+                            spontaneous crowd engagement, and seamless event coordination across technical fests,
+                            cultural programs, and professional gatherings throughout 4 years of engineering. Received
+                            the <strong>Best MC Award at the Cultural Event 2K25</strong>, establishing a proven track
+                            record as a compelling and dynamic public speaker.</p>
+                        <div class="tech-tags">
+                            <span class="tag">Public Speaking</span>
+                            <span class="tag">Leadership</span>
+                            <span class="tag">Best MC Award</span>
+                            <span class="tag">Corporate Event</span>
+                            <span class="tag">15+ Events</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESUME SECTION -->
+        <section id="resume" class="section">
+            <div class="container fade-in center-content">
+                <h2 class="section-title">Download Resume<span class="red-accent">.</span></h2>
+                <p class="resume-subtext">"Available for fresher roles in Java Development, Full Stack Development, and
+                    Software Engineering across Chennai and Bangalore."</p>
+                <a href="resume.pdf" download class="btn-primary magnetic">
+                    ⬇ Download My Resume
+                </a>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section">
+            <div class="container fade-in">
+                <h2 class="section-title">Contact<span class="red-accent">.</span></h2>
+                <div class="contact-grid">
+                    <div class="contact-left">
+                        <p class="contact-tagline">"Let's connect — open to opportunities, collaborations, and
+                            conversations."</p>
+                        <div class="contact-info">
+                            <div class="contact-detail">
+                                <span class="detail-icon">📧</span>
+                                <a href="mailto:sanjaib0522@gmail.com">sanjaib0522@gmail.com</a>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="detail-icon">📞</span>
+                                <span>+91 7904074396</span>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="detail-icon">🔗</span>
+                                <a href="https://linkedin.com/in/sanjaib2207" target="_blank"
+                                    rel="noreferrer">linkedin.com/in/sanjaib2207</a>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="detail-icon">📍</span>
+                                <span>Chennai, Tamil Nadu</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-right">
+                        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="contact-form" onsubmit="event.preventDefault();">
+                            <input type="hidden" name="access_key" value="1896d2c4-0a66-4a3b-8b26-27d652cd28ba">
+                            <input type="text" name="name" placeholder="Name" required>
+                            <input type="email" name="email" placeholder="Email" required>
+                            <input type="text" name="subject" placeholder="Subject" required>
+                            <textarea name="message" rows="5" placeholder="Message" required></textarea>
+                            <button type="submit" class="btn-primary form-btn magnetic">SEND MESSAGE</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-socials">
+                <a href="https://linkedin.com/in/sanjaib2207" target="_blank" rel="noreferrer" title="LinkedIn">
+                    <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="https://github.com/sanjaib2207" target="_blank" rel="noreferrer" title="GitHub">
+                    <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+                <a href="mailto:sanjaib0522@gmail.com" title="Email">
+                    <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </a>
+            </div>
+            <p>© Sanjai B. 2026 — Built with purpose.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
