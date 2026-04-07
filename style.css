@@ -833,6 +833,16 @@ footer {
     grid-column: 1 / -1;
   }
 
+  .about-grid {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .about-section-title {
+    order: -1;
+  }
+
+
   .stats-container {
     grid-template-columns: 1fr 1fr;
     gap: 30px;
@@ -873,8 +883,14 @@ footer {
     left: 0;
   }
 
+  .hero-content {
+    padding: 0 10px;
+  }
+
   .hero-title {
-    font-size: 48px;
+    font-size: 34px;
+    line-height: 1.2;
+    margin-bottom: 15px;
   }
 
   .hero-subtitle {
@@ -883,6 +899,21 @@ footer {
 
   .cert-layout {
     grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cert-middle {
+    order: -1;
+    margin-bottom: 20px;
+  }
+
+  /* Make descriptions permanently visible on mobile so tap doesn't break alignment */
+  .project-card .description {
+    max-height: 1000px;
+    opacity: 1;
+    margin-top: 15px;
+    margin-bottom: 20px;
   }
 
   .stats-container {
@@ -896,7 +927,7 @@ footer {
   }
 
   .hero-title {
-    font-size: 42px;
+    font-size: 28px;
   }
 
   .section-title {
