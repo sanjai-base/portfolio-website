@@ -1,528 +1,288 @@
-# SANJAI B — PERSONAL PORTFOLIO WEBSITE GENERATION PROMPT
-### Format: Task/Instruction | Context | Reasoning/Process | Constraints | Example/Limits | Output Format
+Good. I have a complete picture of your website. Now generating the full prompt.
 
 ---
 
-## ✅ CONFIRMED SECTION ORDER (Top to Bottom)
-1. HERO — Name + Title
-2. ABOUT ME
-3. EDUCATION
-4. EXPERIENCE (Internships)
-5. PROJECTS (Dynamic Hover Cards)
-6. SKILLS
-7. CERTIFICATIONS
-8. ACADEMIC ACHIEVEMENTS
-9. RESUME DOWNLOAD
-10. CONTACT
+Here is your complete prompt. Copy everything between the dividers and paste it into Anti Gravity.
 
 ---
 
----
-
-# 📌 SECTION 1 — TASK / INSTRUCTION
-
-Build a **complete, single-page personal portfolio website** for **Sanjai B**, a final-year B.Tech student in Artificial Intelligence and Data Science targeting fresher Java Full Stack Developer roles in Chennai and Bengaluru.
-
-The website must:
-- Be built in **pure HTML5, CSS3, and Vanilla JavaScript** (no frameworks needed — must be self-contained in one HTML file or max 3 files: index.html, style.css, script.js)
-- Be **fully responsive** — desktop, tablet, and mobile
-- **Exactly replicate** the dark luxury aesthetic of the "Gilber" reference portfolio
-- Include **zero photos or avatars** of the person anywhere on the site
-- Have **smooth scroll navigation**, animated section entrances, and dynamic hover interactions
-- Be **recruiter-ready and ATS-impression optimized** for visual presentation
-
-The website generator AI must treat this prompt as a **100x deep-dive instruction** — every section, every word, every color, every animation, every pixel must be crafted with maximum attention to detail. No generic filler content. No placeholder text. All real data is provided below.
+**PROMPT START**
 
 ---
 
----
+**ROLE / TASK / INSTRUCTION**
 
-# 📌 SECTION 2 — CONTEXT
+You are an elite senior frontend engineer and spatial UI designer with deep expertise in cutting-edge web design systems, CSS animation, and immersive visual experiences. Your task is to completely rebuild the portfolio website of Sanjai B from the ground up — updating all content, replacing the entire design language with a Spatial UI system, and ensuring the output is production-ready, single-file HTML with embedded CSS and JavaScript.
 
-## 2.1 — Personal Information
-| Field | Value |
-|---|---|
-| Full Name | Sanjai B |
-| Email | sanjaib0522@gmail.com |
-| Phone | +91 7904074396 |
-| LinkedIn | linkedin.com/in/sanjaib2207 |
-| Location | Chennai, Tamil Nadu |
-| GitHub | (add your GitHub URL here before giving to developer) |
+This is not a minor update. This is a full identity transformation of the website from a Java Full Stack Developer portfolio to an AI Developer portfolio. Every section must be rewritten with new content. Every visual element must be redesigned to match the Spatial UI design language described below.
 
 ---
 
-## 2.2 — Design Reference (Gilber Portfolio — Exact Style Rules)
+**CONTEXT — WHO SANJAI B IS**
 
-### Color Palette
-| Element | Color Code |
-|---|---|
-| Background (ALL sections) | `#111111` (near-black) |
-| Primary Text | `#FFFFFF` (white) |
-| Section Subtitle / Small text | `#AAAAAA` (light grey) |
-| Red Accent (dots, CTA, highlights) | `#E63221` |
-| Card Background (Projects) | `rgba(255,255,255,0.04)` — semi-transparent glass |
-| Card Border | `rgba(255,255,255,0.08)` |
-| Card Hover Background | `rgba(255,255,255,0.09)` |
-| Navbar Background | `rgba(17,17,17,0.95)` with `backdrop-filter: blur(10px)` |
+Use the following information exactly as provided throughout all sections of the website. Do not invent anything. Do not add information that is not listed here.
 
-### Typography
-| Usage | Font | Size | Weight |
-|---|---|---|---|
-| Hero Name | Inter / Poppins Bold | 80px desktop / 42px mobile | 800 |
-| Section Headings | Inter / Poppins | 48px desktop / 30px mobile | 700 |
-| Body / Description | Inter | 16px | 400 |
-| Nav Links | Inter | 13px | 500 |
-| Card Title | Inter | 20px | 600 |
-| Red Period Accent | Same as heading | Same size | 800 |
+**Personal Details:**
+Name: Sanjai B
+Email: sanjaib0522@gmail.com
+Phone: +91 7904074396
+LinkedIn: linkedin.com/in/sanjaib2207
+GitHub: github.com/sanjai-base
+Portfolio URL: sanjai-base.github.io/portfolio-website
+Location: Chennai, Tamil Nadu
 
-### Signature Design Elements
-- **Red dot after every major heading:** e.g., `About Me<span style="color:#E63221">.</span>`
-- **Fixed sticky navbar** — blurred dark background, name left, nav links center, active = red
-- **Fixed left sidebar** — LinkedIn / GitHub / Email icons stacked vertically, small (20px), white, hover = red
-- **Fixed right sidebar** — thin 3px red vertical line that grows from top to bottom as user scrolls (scroll progress indicator)
-- **Section entrance animations** — elements fade up with `opacity: 0 → 1` + `translateY(30px → 0)` using `IntersectionObserver`
-- **Full-viewport sections** — each section `min-height: 100vh`, centered content
-- **Footer** — `© Sanjai B. 2026` centered, small grey text
+**Professional Identity:**
+Title: Generative AI Engineer
+Tagline: "Building intelligent systems. Designing AI that thinks. Solving real problems."
 
----
+**About Section:**
+"I am Sanjai B, a 2026 B.Tech AI & Data Science graduate from St. Joseph's College of Engineering, Chennai (CGPA: 8.89). I build production-ready Generative AI systems, LLM-driven applications, RAG pipelines, and intelligent automation platforms. My work spans agentic AI workflows, NLP pipelines, prompt engineering, deep learning, and full-stack AI development using Python, LangChain, LangGraph, FastAPI, and PyTorch. I have built 5+ real-world AI projects and completed 4 internships during my engineering journey. Beyond technology, I am a national-level symposium winner, a dynamic public speaker, and an emcee with 15+ events — qualities that make me a strong communicator and collaborative team member. I am actively seeking Generative AI Engineer, AI/ML Engineer, and Applied AI roles in Chennai and Bengaluru."
 
-## 2.3 — About Me Section Content
+**Stats:**
+5+ AI Projects Built
+4+ Internships Completed
+1 National Symposium Win
+8.89 CGPA
 
-**Section Heading:** `About Me.`
+**Education:**
+1. St. Joseph's College of Engineering — B.Tech AI & Data Science — CGPA: 8.89 — 2022 to 2026
+2. Nirmala Metric Hr. Sec. School — HSC (Class XII) — 75% — 2021 to 2022
+3. Nirmala Metric Hr. Sec. School — SSLC (Class X) — 75% — 2019 to 2020
 
-**Body Text (use this exact upgraded professional paragraph):**
+**Experience / Internships (list all four):**
 
-> "I am a passionate and performance-driven Software Developer with a strong foundation in Artificial Intelligence, Data Science, and Full Stack Java Development. Currently pursuing B.Tech in AI & Data Science at St. Joseph College of Engineering, Chennai (Batch 2026) with a CGPA of 8.49. I specialize in backend engineering — designing scalable REST APIs, microservices architectures, and AI-integrated backend systems using Java, Spring Boot, and Python. I thrive at the intersection of intelligent systems and enterprise software, writing clean, efficient, and production-ready code that solves real-world problems. Beyond technology, I am a proven communicator, a dynamic public speaker, and a natural leader — qualities that amplify my impact as an engineer and teammate. I am actively seeking high-impact fresher roles as a Java Developer or Full Stack Developer in Chennai and Bengaluru."
+1. Java Full Stack Developer Intern — QSpiders, Chennai — January 2026 to Present
+Description: Developing full-stack enterprise applications using Java, Spring Boot, Angular, PostgreSQL, and REST APIs. Applying Agile methodologies, SDLC best practices, unit testing, integration testing, debugging, and code reviews in a collaborative team environment.
 
-**Two highlight stat boxes (display side by side below paragraph):**
-- Box 1: `5+` — *Internships & Training Programs*
-- Box 2: `5+` — *Real-World Projects Built*
+2. Java Full Stack Trainee — TNS India Foundation (TNSIF) | Capgemini-Sponsored Program, Chennai — September 2025 to December 2025
+Description: Built a complete User Management System under structured mentorship from Capgemini-sponsored industry mentors using Spring Boot, Angular, and PostgreSQL. Implemented JWT Authentication, RBAC, unit testing, and integration testing across a 4-month full-stack training program.
 
----
+3. AI Intern — Centre for Apple Technologies, Rajalakshmi Institute of Technology, Chennai — July 2024 to August 2024
+Description: Developed AI-driven applications using Python, Machine Learning, and REST APIs. Applied model evaluation, data preprocessing, and systematic debugging to build scalable AI automation workflows. Improved processing efficiency by 30%.
 
-## 2.4 — Education Section Content
+4. Data Analytics Intern — CreatiVerse, Chennai — August 2024 to September 2024
+Description: Developed analytics solutions using Python, Pandas, NumPy, and SQL to extract, clean, and analyse datasets generating actionable business insights. Reduced manual reporting effort by 35% and delivered insights 2x faster to stakeholders through automated data processing pipelines.
 
-**Section Heading:** `Education.`
+**Projects (list all five):**
 
-Display as a **vertical timeline** (line on left, dots at each entry, content on right).
+Project 1: AI-First CRM HCP Module — Log Interaction Screen
+Description: Built an AI-driven CRM platform using FastAPI, PostgreSQL, Gemini API, and LangGraph to automate customer interactions. Implemented conversational AI chatbot capabilities, RAG-based retrieval pipelines, and REST API workflows. Designed, tested, and refined prompts by evaluating AI-generated outputs against accuracy, relevance, and completeness metrics, driving iterative improvements. Deployed as a production-ready agentic AI system.
+Tech tags: Python, FastAPI, Gemini API, LangGraph, RAG, LangChain, PostgreSQL, REST APIs, Prompt Engineering
 
-| Institution | Qualification | Score | Year |
-|---|---|---|---|
-| St. Joseph College of Engineering, Chennai | B.Tech — Artificial Intelligence & Data Science | CGPA: 8.49 | 2022 – 2026 |
-| Nirmala Metric Hr. Sec. School | HSC (Class XII) | 75% | 2021 – 2022 |
-| Nirmala Metric Hr. Sec. School | SSLC (Class X) | 75% | 2019 – 2020 |
+Project 2: AI-Powered Enterprise Workflow Automation Platform
+Description: Developed a multi-tenant enterprise AI automation platform using OpenAI, Spring Boot, PostgreSQL, Redis, and React. Integrated LLM-driven orchestration, Apache Kafka event streaming, CI/CD pipelines, Docker, and Kubernetes. Improved workflow efficiency by 35% and reduced deployment effort by 40%.
+Tech tags: OpenAI, Spring Boot, React, PostgreSQL, Redis, Docker, Kubernetes, Apache Kafka, CI/CD, LLM Optimization
 
-Each entry: Institution name in white bold, qualification in grey, score in red, year in small grey.
+Project 3: Docsify — AI-Powered Document Summarization Platform
+Description: Engineered an NLP and LLM-based intelligent document summarization platform using Python, Flask, LangChain, and Semantic Analysis. Built retrieval-optimized pipelines and output guardrails evaluating summary quality against accuracy and completeness benchmarks. Reduced manual document review effort significantly.
+Tech tags: Python, Flask, NLP, LLMs, LangChain, Semantic Analysis, RAG, Prompt Engineering
 
----
+Project 4: AI-Powered Violence Detection System Using CCTV Surveillance (Final Year Project)
+Description: Developed a deep learning real-time violence detection system using Python, PyTorch, YOLOv8, and OpenCV on the RWF-2000 benchmark dataset. Achieved 94.75% classification accuracy. Improved detection accuracy by 20% through hyperparameter tuning and model optimization. Reduced false alerts by 25% through systematic testing and validation.
+Tech tags: Python, PyTorch, YOLOv8, OpenCV, Deep Learning, Computer Vision, CNN, Neural Networks
 
-## 2.5 — Experience Section Content
+Project 5: Jarvis AI Bot — Intelligent Voice Assistant
+Description: Developed an intelligent voice-controlled virtual assistant using Python, Speech Recognition, pyttsx3, and NLP libraries. Engineered to automate desktop operations and web tasks through natural voice commands, demonstrating applied AI, NLP, and human-computer interaction design.
+Tech tags: Python, NLP, Speech Recognition, pyttsx3, Automation, AI Assistant
 
-**Section Heading:** `Experience.`
+**Skills (use these exact categories and skills):**
 
-Display as **horizontal scrollable cards OR vertical stacked timeline** — each card has:
-- Company name (white bold)
-- Role (red, small caps)
-- Duration + Location (grey)
-- Bullet description (white, normal weight)
+Programming & Libraries: Python, Java, JavaScript, TypeScript, SQL, Pandas, NumPy, Scikit-learn, PyTorch, TensorFlow
+Generative AI & LLM: Generative AI, Large Language Models (LLMs), Prompt Engineering, Prompt Design, Prompt Testing, Prompt Refinement, RAG, AI Agents, Conversational AI, LLM Optimization, LLM Customization, Agentic AI Workflows
+GenAI Frameworks: LangChain, LangGraph, OpenAI, Gemini API, FastAPI, Flask
+Machine Learning & Deep Learning: Machine Learning, Deep Learning, NLP, Computer Vision, Model Evaluation, Neural Networks, YOLOv8, Transformer Architecture
+Backend & DevOps: Spring Boot, REST APIs, Microservices, PostgreSQL, MySQL, Redis, Docker, Kubernetes, CI/CD Pipelines, AWS, Git, GitHub
+Professional Skills: Prompt Engineering, Cross-Functional Collaboration, Public Speaking, Problem Solving, Research, Documentation, Communication
 
-### Entry 1 — QSpiders (Current)
-- **Company:** QSpiders
-- **Role:** Java Full Stack Trainee
-- **Duration:** January 2026 — Present | Chennai
-- **Description:** Undergoing intensive Java Full Stack training covering Core Java, Advanced Java (JDBC, Servlets, JSP), Manual Testing, and Automation Testing with Selenium. Gained hands-on experience in test case design, bug reporting, SDLC management, and applying best practices across enterprise software development workflows.
+**Certifications (list all four):**
+1. VEI Technologies Pvt. Ltd — Full Stack Development using Python
+2. Imarticus Learning — Full Stack Development using Node.JS
+3. CreatiVerse — Data Analytics in Python
+4. LinkedIn Learning — Master Class in Artificial Intelligence Tools
 
-### Entry 2 — Arttifai Tech
-- **Company:** Arttifai Tech
-- **Role:** Python Developer Intern
-- **Duration:** June 2025 – July 2025 | Chennai
-- **Description:** Developed Python applications and backend logic while strengthening problem-solving skills through real-world software development tasks. Executed debugging activities and contributed to live development workflows.
+**Achievements (list both):**
+1. First Place — National Level AI/ML Technical Symposium 2024 at Madha Engineering College. Engineered a multimodal voice and image recognition intelligent calculator using AI, ML, Computer Vision, and NLP. Presented to an industry expert panel. Won First Place and a cash prize of ₹2,000.
+2. Best Emcee Award 2025 — Master of Ceremonies for 15+ college and corporate events throughout 4 years of engineering. Delivered high-energy, articulate performances at technical fests, cultural programs, and a prestigious corporate IT company event. Received Best MC Award at Cultural Event 2K25.
 
-### Entry 3 — Centre for Apple Technologies, Rajalakshmi Institute of Technology
-- **Company:** Centre for Apple Technologies, RIT
-- **Role:** AI Intern
-- **Duration:** July 2024 | Chennai
-- **Description:** Developed Docsify — an NLP-based intelligent document summarization system with backend processing and REST API integration. Maintained technical documentation and communicated project status across all SDLC phases. Applied best practices in API testing, system validation, and SOPs for backend development.
+**Resume Download:**
+Available for: Generative AI Engineer, AI/ML Engineer, Applied AI roles in Chennai and Bengaluru.
+Resume file: resume.pdf
 
-### Entry 4 — CreatiVerse
-- **Company:** CreatiVerse
-- **Role:** Data Analytics Intern
-- **Duration:** August 2024 – September 2024 | Chennai
-- **Description:** Executed Python-based data processing and analytics projects using Pandas, NumPy, and Matplotlib. Applied mathematics and statistics to generate actionable insights from structured datasets and communicated findings to the team.
+**Contact Form:**
+Keep the existing Web3Forms integration with access_key: 1896d2c4-0a66-4a3b-8b26-27d652cd28ba
 
 ---
 
-## 2.6 — Projects Section Content
+**REASONING / PROCESS**
 
-**Section Heading:** `Projects.`
+Follow this exact sequence when rebuilding the website:
 
-### ⚡ CRITICAL PROJECT SECTION INTERACTION DESIGN:
-- Display all 5 projects as **transparent glass-morphism cards** in a grid (2 columns desktop, 1 column mobile)
-- Each card default state: shows only the **Project Title** (large, white, bold) + a subtle **tech stack tag row** at the bottom
-- On **hover / cursor approach**: card smoothly **scales up** (`transform: scale(1.04)`), background becomes slightly more opaque, and the full **project description slides up** from the bottom with a smooth `max-height` or `translateY` animation
-- Card border: `1px solid rgba(255,255,255,0.08)` — glows to `rgba(226,50,33,0.4)` (red glow) on hover
-- Each card has a small red number `01`, `02`, etc. in the top-right corner
-- Tech tags are small pill-shaped badges in dark with white text
+Step 1 — Establish the Spatial UI design system in CSS first. Define all CSS variables, spatial layers, depth values, glass morphism properties, lighting effects, and animation keyframes before writing any HTML.
 
-### Project 1 — AI-Powered Women Harassment Detection System
-- **Display Title:** AI-Powered Harassment Detection System
-- **Number:** 01
-- **Tech Stack Tags:** Python | OpenCV | TensorFlow | CNN | YOLO | Deep Learning
-- **Hover Description:** Built an AI-powered CCTV monitoring system using Python, OpenCV, TensorFlow, and deep learning models (CNN/YOLO) to detect harassment and violent behavior in real time. Implemented video frame processing, activity detection algorithms, and automated SOS alerts with GPS location sharing for faster emergency response. Applied mathematics and statistics for model tuning and coordinated real-time performance monitoring.
+Step 2 — Rebuild the HTML structure section by section, applying the Spatial UI classes and components defined in Step 1.
 
-### Project 2 — Microservices-Based Online Learning Platform
-- **Display Title:** Microservices Online Learning Platform
-- **Number:** 02
-- **Tech Stack Tags:** Java | Spring Boot | Spring Cloud | JWT | API Gateway | Eureka
-- **Hover Description:** Developed a production-grade microservices-based online learning platform using Java Spring Boot and Spring Cloud. Architected services for authentication, user management, course management, and enrollment. Implemented JWT authentication, API Gateway routing, Eureka service discovery, software testing & validation, and full technical documentation across the entire SDLC.
+Step 3 — Write the JavaScript last, implementing scroll behavior, intersection observers, cursor effects, and any interactive spatial elements.
 
-### Project 3 — Full-Stack User Management System
-- **Display Title:** Full-Stack User Management System
-- **Number:** 03
-- **Tech Stack Tags:** Spring Boot | Angular | PostgreSQL | REST API | Postman
-- **Hover Description:** Developed, tested, and debugged a complete full-stack User Management System using Spring Boot (backend), Angular (frontend), and PostgreSQL (database). Executed RESTful API CRUD operations, performed Postman API testing, maintained technical documentation, and applied best practices and SOPs for backend business logic implementation.
-
-### Project 4 — Docsify — AI Document Summarization Platform
-- **Display Title:** Docsify — AI Document Summarizer
-- **Number:** 04
-- **Tech Stack Tags:** NLP | React | Flask | GPT Models | Python
-- **Hover Description:** Built an AI-driven intelligent web platform for document summarization and visual explanation using Natural Language Processing, React (frontend), Flask APIs (backend), and GPT models. Designed to simplify complex technical and academic content into structured, easy-to-understand summaries with visual context — bridging the gap between raw documents and human comprehension.
-
-### Project 5 — Jarvis AI Bot — Intelligent Voice Assistant
-- **Display Title:** Jarvis AI Bot — Voice Assistant
-- **Number:** 05
-- **Tech Stack Tags:** Python | Speech Recognition | pyttsx3 | NLP | Automation
-- **Hover Description:** Developed 'Jarvis AI Bot' — a Python-powered intelligent virtual voice assistant using Speech Recognition, pyttsx3 (text-to-speech), and NLP libraries. Engineered to automate desktop operations and web tasks through natural voice commands, demonstrating applied AI, automation capabilities, and human-computer interaction design.
+Step 4 — Verify every content item from the context above is present in the correct section before finalising the output.
 
 ---
 
-## 2.7 — Skills Section Content
+**CONSTRAINTS**
 
-**Section Heading:** `Skills.`
+Output must be a single HTML file with all CSS in a `<style>` tag in the `<head>` and all JavaScript in a `<script>` tag at the bottom of the `<body>`. No external CSS frameworks. No external JavaScript libraries. Fonts may be loaded from Google Fonts. No React, no Vue, no build tools.
 
-Display as **grouped skill blocks** — each group has a label and skill pills/bars.
+Do not remove or change any contact details, links, or the Web3Forms access key.
 
-### Group 1 — Programming Languages
-`Java` `Python` `SQL` `Prompt Engineering`
+Keep the image paths exactly as they are: `image collection/hero-removebg-preview.png`, `image collection/about-removebg-preview.png`, `image collection/certifications-removebg-preview.png` and so on.
 
-### Group 2 — Backend Development
-`Spring Framework` `Spring Boot` `REST API Development` `Microservices Architecture` `JWT Authentication` `API Gateway`
+Keep `resume.pdf` as the resume download link.
 
-### Group 3 — Database & API Tools
-`PostgreSQL` `Oracle SQL` `Postman` `API Testing`
+The website must work on both desktop and mobile. All sections must be responsive.
 
-### Group 4 — Developer Tools
-`Git` `GitHub` `VS Code` `Power BI`
-
-### Group 5 — Testing & SDLC
-`Manual Testing` `Automation Testing (Selenium)` `Software Testing & Validation` `Bug Fixing & Debugging` `SDLC Management` `Test Case Design` `Technical Documentation` `SOP Implementation`
-
-### Group 6 — Core Strengths
-`OOP` `Data Structures & Algorithms` `DBMS` `Problem Solving` `Public Speaking` `Team Collaboration` `Cross-functional Communication`
-
-**Visual style:** Each skill pill is a small rounded rectangle — dark background `rgba(255,255,255,0.06)`, white text, `1px solid rgba(255,255,255,0.1)` border. On hover: border turns red `#E63221`, background lightens slightly.
+Do not add fake testimonials, fake company logos, or any content not listed in the context above.
 
 ---
 
-## 2.8 — Certifications Section Content
+**SPATIAL UI DESIGN SYSTEM — THE MOST IMPORTANT PART OF THIS ENTIRE PROMPT**
 
-**Section Heading:** `Certifications.`
+This is the core transformation. Read this section more carefully than any other. The output must feel like a completely different universe from the current website.
 
-Display as **3 horizontal cards** side by side (stack on mobile).
+**What Spatial UI Is:**
 
-Each card: Issuing org name bold white, cert title in grey below, a small red badge icon top right.
+Spatial UI is a design language that simulates physical three-dimensional space on a flat screen. It creates the illusion of depth, distance, and atmosphere. Elements feel like they exist at different depths — some close to the viewer, some far in the background — creating a layered, dimensional environment rather than a flat page. Think of it as designing a room instead of a canvas. The viewer feels like they are looking into a space, not at a surface.
 
-| Issuing Organization | Certification Title |
-|---|---|
-| CreatiVerse | Data Analytics in Python |
-| LinkedIn Learning | Master Class: Artificial Intelligence Tools |
-| Arttifai Tech | Python Programming |
+**The Background — The Foundation of the Spatial Environment:**
 
----
+The background must not be a flat colour. It must feel like looking into infinite dark space. Implement it as a deep dark void — primary background colour is #050508, close to pure black but with a very slight blue undertone to suggest depth and atmosphere. On top of this void, add multiple layers of ambient light that seem to come from different points in three-dimensional space:
 
-## 2.9 — Academic Achievements Section Content
+Layer 1 — A large, very soft, very low-opacity radial gradient blob of deep indigo/violet (#3b0764 at 6% opacity) positioned in the upper-left quadrant of the viewport. This blob should be enormous — at least 60vw in diameter — and should blur into nothing at its edges. It represents a distant light source deep in space.
 
-**Section Heading:** `Achievements.`
+Layer 2 — A second ambient blob of deep blue (#0c1445 at 8% opacity) positioned in the lower-right, slightly smaller, representing a second atmospheric light source.
 
-Display as **2 large achievement cards** stacked vertically — each card has a large red quote mark or trophy icon, bold headline, and detail paragraph.
+Layer 3 — An extremely subtle animated noise or grain texture overlaid at 2-3% opacity using an SVG filter or CSS noise technique. This adds physical texture to the void and prevents it from looking digitally flat.
 
-### Achievement 1 — Zephyr Symposium 2024
-- **Headline:** 🏆 First Place — Zephyr Symposium 2024, Madha Engineering College
-- **Detail:** Spearheaded an award-winning AI and ML research project at Zephyr Symposium 2024, engineering an innovative **voice and image recognition-powered intelligent calculator** that redefined human-computer interaction using cutting-edge artificial intelligence. Pioneered the design and development of a multimodal calculator integrating voice recognition and computer vision algorithms — demonstrating advanced applied machine learning capabilities. Presented to a panel of industry experts, showcasing deep technical expertise in ML model integration, NLP, and image recognition. Secured **First Place recognition and a cash prize of ₹2,000** in a competitive academic environment.
-- **Tags:** `AI/ML` `Computer Vision` `NLP` `First Place` `₹2,000 Prize`
+Layer 4 — A very faint grid of horizontal and vertical lines at 0.5% opacity — like a spatial coordinate system or a reference plane floating in the void. Lines should be 1px wide, spaced 80px apart, pure white, and so subtle they are almost invisible. This creates the sense of three-dimensional space without drawing attention to itself.
 
-### Achievement 2 — Master of Ceremonies
-- **Headline:** 🎤 Master of Ceremonies — 15+ Events | Best MC Award 2K25
-- **Detail:** Commanded the stage as Master of Ceremonies for **15+ collegiate events** and served as the official MC for a **prestigious corporate IT company event** — consistently delivering high-energy, confident, and articulate performances that captivated large audiences. Demonstrated exceptional stage presence, spontaneous crowd engagement, and seamless event coordination across technical fests, cultural programs, and professional gatherings throughout 4 years of engineering. Received the **Best MC Award at the Cultural Event 2K25**, establishing a proven track record as a compelling and dynamic public speaker.
-- **Tags:** `Public Speaking` `Leadership` `Best MC Award` `Corporate Event` `15+ Events`
+These four layers together should make the background feel like the user is looking into a deep, atmospheric space station or a neural network environment — not a webpage.
 
----
+**Depth — The Core Principle:**
 
-## 2.10 — Resume Download Section Content
+Every element on the page must exist at a specific depth layer. Define at minimum five depth layers using CSS z-index and subtle scale or transform values:
 
-**Section Heading:** `Download Resume.`
+Depth 5 (closest) — Navigation bar, cursor, interactive buttons. Slightly larger, full opacity, strongest shadows.
 
-**Layout:** Full-width centered section with the following:
-- Subtext: *"Available for fresher roles in Java Development, Full Stack Development, and Software Engineering across Chennai and Bengaluru."*
-- One large red CTA button: `⬇ Download My Resume` — clicking this downloads Sanjai's resume PDF
-- Button style: `background: #E63221`, white bold text, padding `16px 48px`, `border-radius: 2px`, hover: slightly brighter red + subtle scale
+Depth 4 (near) — Section titles, hero text, primary cards. Normal scale, full opacity, medium drop shadow.
 
----
+Depth 3 (middle) — Card content, skill pills, project descriptions. Slight scale reduction, high opacity.
 
-## 2.11 — Contact Section Content
+Depth 2 (far) — Background decorative elements, floating geometric shapes. Lower opacity, more blur.
 
-**Section Heading:** `Contact.`
+Depth 1 (farthest) — The ambient background blobs, the grid, the noise texture. Lowest opacity, heaviest blur.
 
-**Layout:** Two-column split (like Gilber) — left side: contact details, right side: tagline + contact form
+**Glass Morphism Cards — The Primary Component:**
 
-**Left Column:**
-- Tagline: *"Let's connect — open to opportunities, collaborations, and conversations."*
-- 📧 Email: `sanjaib0522@gmail.com`
-- 📞 Phone: `+91 7904074396`
-- 🔗 LinkedIn: `linkedin.com/in/sanjaib2207`
-- 📍 Location: `Chennai, Tamil Nadu`
+Every card in the website — project cards, experience cards, skill groups, certification cards, achievement cards — must use a glass morphism style that creates the illusion of frosted glass floating in space:
 
-**Right Column — Contact Form:**
-- Input: Name
-- Input: Email
-- Input: Subject
-- Textarea: Message
-- Red submit button: `SEND MESSAGE`
+Background: rgba(255, 255, 255, 0.04) with `backdrop-filter: blur(20px) saturate(180%)`. On hover this transitions to rgba(255, 255, 255, 0.08).
 
----
+Border: A 1px border using a linear gradient — the top and left edges of the card should have slightly higher opacity white (rgba(255,255,255,0.15)) while the bottom and right edges fade to near-invisible (rgba(255,255,255,0.03)). This mimics how real glass catches light from above and to the left.
 
----
+Box shadow: Three layered shadows working together — a large outer glow in the accent colour (rgba(131, 48, 233, 0.08) spread 0px blur 40px), a medium ambient shadow (rgba(0,0,0,0.4) blur 20px), and an inner highlight along the top edge (inset 0 1px 0 rgba(255,255,255,0.1)).
 
-# 📌 SECTION 3 — REASONING / PROCESS
+On hover, the card should appear to float closer — use `transform: translateY(-8px) translateZ(20px)` combined with an increased box shadow. The hover transition should be 0.4 seconds with a cubic-bezier easing that has a slight spring feel.
 
-## 3.1 — Page Architecture
-- Single HTML page with `id`-based anchor sections
-- Navbar links use `scroll-behavior: smooth` and `href="#section-id"`
-- JavaScript `IntersectionObserver` triggers `.visible` class on each section when it enters viewport
-- CSS transitions: `opacity 0.7s ease, transform 0.7s ease` on `.visible`
+**Floating Geometric Shapes:**
 
-## 3.2 — Navbar Logic
-```
-[Sanjai B]    [About] [Education] [Experience] [Projects] [Skills] [Certifications] [Achievements] [Contact]    [LinkedIn ↗]
-```
-- On scroll past 80px: navbar gets `box-shadow: 0 2px 20px rgba(0,0,0,0.5)`
-- Active section link turns `color: #E63221`
-- Mobile: hamburger icon collapses to dropdown menu
-- Logo "Sanjai B" on left — clicking scrolls to top
+Behind the cards, at depth 2, add floating geometric shapes that move very slowly in continuous animation loops. These are purely decorative and exist to reinforce the spatial depth of the environment:
 
-## 3.3 — Hero Section Logic
-```
-[Full black screen]
+Shape 1 — A wireframe icosahedron (20-sided polyhedron) or a simple rotating octahedron built entirely in CSS using clip-path or border transformations. Size: 200px. Colour: rgba(131, 48, 233, 0.06). Rotation animation: 40 seconds continuous, linear. Positioned in the top-right of the hero section.
 
-        Sanjai B.        ← 80px, white bold, period in #E63221
-   Java Full Stack Developer   ← 22px, grey, letter-spaced
-"Building intelligent systems. Writing clean code. Solving real problems."  ← italic, grey
-        [↓ scroll indicator arrow, bouncing]
-```
-- Entrance animation: name fades in from `translateY(-20px)`, subtitle follows 200ms later, tagline 400ms later
-- Scroll arrow: bouncing CSS animation, clicking scrolls to About section
+Shape 2 — A series of 3 concentric rings (circles with border only, no fill). Sizes: 300px, 220px, 140px. Border colour: rgba(255,255,255,0.04). These should pulse slowly — a very slow scale from 1.0 to 1.03 over 6 seconds, infinite. Positioned behind the About section.
 
-## 3.4 — Projects Card Hover Logic
-```css
-/* DEFAULT STATE */
-.project-card {
-  background: rgba(255,255,255,0.04);
-  border: 1px solid rgba(255,255,255,0.08);
-  padding: 40px;
-  border-radius: 4px;
-  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  cursor: pointer;
-}
+Shape 3 — Scattered small dots (8-12px circles) at various positions throughout the page, resembling stars or distant points of light. These should have extremely low opacity (0.03-0.08) and slowly drift upward in a continuous animation.
 
-.project-card .description {
-  max-height: 0;
-  overflow: hidden;
-  opacity: 0;
-  transition: max-height 0.5s ease, opacity 0.4s ease;
-}
+**Typography — Spatial Hierarchy:**
 
-/* HOVER STATE */
-.project-card:hover {
-  transform: scale(1.04);
-  background: rgba(255,255,255,0.09);
-  border-color: rgba(226,50,33,0.5);
-  box-shadow: 0 8px 40px rgba(226,50,33,0.15);
-}
+Fonts: Use Space Grotesk (headings) and Inter (body). Both available on Google Fonts.
 
-.project-card:hover .description {
-  max-height: 300px;
-  opacity: 1;
-}
-```
+Hero title: 96px, font-weight 800, letter-spacing -2px. Text should have a very subtle gradient from pure white (#FFFFFF) to a slightly dimmer white (#D0D0D0) from top to bottom — creating the impression that the text is physically illuminated from above. Apply `text-shadow: 0 0 80px rgba(131, 48, 233, 0.3)` for a faint purple aura around the name.
 
-## 3.5 — Scroll Progress Bar
-```javascript
-window.addEventListener('scroll', () => {
-  const scrollTop = window.scrollY;
-  const docHeight = document.body.scrollHeight - window.innerHeight;
-  const progress = (scrollTop / docHeight) * 100;
-  document.getElementById('scroll-progress').style.height = progress + '%';
-});
-```
-Right sidebar: `position: fixed; right: 0; top: 0; width: 3px; height: 100vh; background: #222;`
-Inner fill div: `background: #E63221; height: 0%; transition: height 0.1s`
+Section titles: 52px, font-weight 700. The red accent dot after each title should remain from the original design — it is a recognisable brand element. Keep the `.red-accent` class on the period.
 
-## 3.6 — Left Sidebar Social Icons
-```
-position: fixed; left: 20px; top: 50%; transform: translateY(-50%);
-display: flex; flex-direction: column; gap: 20px;
-Icons: LinkedIn, GitHub, Email — SVG 20px white, hover color: #E63221
-```
+Body text: 16px, line-height 1.75, colour rgba(255,255,255,0.65) — not pure white, because in a spatial environment, secondary text sits further back and receives less light.
+
+**The Navigation Bar — Floating in Space:**
+
+The navbar must not sit on a solid background. It should appear to float above the page content as a thin, glass morphism bar. Background: rgba(5, 5, 8, 0.7) with backdrop-filter: blur(40px). Border-bottom: 1px solid rgba(255,255,255,0.06). On scroll, the navbar should add a subtle purple glow: box-shadow: 0 0 30px rgba(131, 48, 233, 0.1).
+
+Navigation links should have no underline. On hover, a line should appear beneath the link that slides in from the left — implemented with a ::after pseudo-element with a left-to-right transform scale animation. The line colour should be the accent purple (#8330e9), not the original red.
+
+The accent colour for the entire website shifts from the original red (#D10000) to a deep space purple (#8330e9) for interactive elements, hover states, and glows. Keep the red accent (.) dots on section titles only as a contrast element.
+
+**Hero Section — The Spatial Landing:**
+
+The hero section must be a full-viewport immersive experience. It should contain: the hero title (name), the job title below it, and the tagline below that — exactly as in the original structure. But surround them with the spatial atmosphere. The floating geometric shapes from the background section should be visible here. The background blobs should create a subtle purple atmospheric glow that appears to emanate from behind and around the text.
+
+Add a very subtle scanning line effect — a single horizontal line that very slowly sweeps from top to bottom of the viewport at extreme low opacity (0.03), continuously, like a radar scan. This reinforces the technological spatial environment without being distracting.
+
+The hero content should animate in on page load: the name fades and translates up with a 0.8s duration, the subtitle follows at 0.2s delay, the tagline at 0.4s delay. Use `cubic-bezier(0.16, 1, 0.3, 1)` for a smooth spring feel.
+
+Add a scroll indicator at the bottom of the hero section — a small downward chevron or animated dots that fade in and out, indicating the user should scroll.
+
+**Scroll-Triggered Depth Animations:**
+
+As the user scrolls and new sections enter the viewport, elements should not simply fade in — they should appear to emerge from depth. Implement this by combining opacity 0 to 1 with a `transform: translateZ(-30px) translateY(40px)` to `translateZ(0) translateY(0)` transition. This creates the impression that content is floating forward out of the background as it comes into view.
+
+Use an Intersection Observer to trigger these animations. Each item in the timeline (experience, education) should animate in sequence with a 150ms stagger — first item emerges, then second, then third.
+
+**Cursor — Custom Spatial Cursor:**
+
+Keep the dual-cursor system from the original (dot + outline ring). Update the colours: the dot should be the space purple (#8330e9), small and sharp (6px diameter). The outline ring should be 28px, border 1px solid rgba(131,48,233,0.6), with a transition lag of 80ms to make it feel like it's catching up — reinforcing the spatial depth metaphor. On hovering over interactive elements (buttons, cards, links), the ring should expand to 44px and fill with rgba(131,48,233,0.08).
+
+**Skill Pills — Spatial Tags:**
+
+Replace plain pill buttons with spatial tags. Each pill should have: background rgba(131,48,233,0.08), border 1px solid rgba(131,48,233,0.2), border-radius 6px, font-size 13px. On hover, the background should increase to rgba(131,48,233,0.18) and a faint purple glow should appear: box-shadow: 0 0 12px rgba(131,48,233,0.3). The transition is 0.2 seconds.
+
+**Accent Colour Reference:**
+Primary accent: #8330e9 (space purple)
+Secondary accent: keep #D10000 (red) only for the period dots after section titles
+Background void: #050508
+Card glass: rgba(255,255,255,0.04)
+Text primary: rgba(255,255,255,0.92)
+Text secondary: rgba(255,255,255,0.60)
 
 ---
 
----
+**EXAMPLES / LIMITS**
 
-# 📌 SECTION 4 — CONSTRAINTS
+Examples of websites that capture the correct spatial UI feel for reference and inspiration (do not copy, only use as direction): Linear.app, Vercel.com home page, Framer.com, and Apple's Vision Pro product page. These all share the qualities of depth, glass, subtle grain, and restrained animation.
 
-1. **NO photos, avatars, or illustrations of any person** anywhere on the site
-2. **NO stock images** — the site is 100% typography, color, and CSS-based
-3. **NO Bootstrap** — custom CSS only (Tailwind is acceptable if developer prefers)
-4. **All content must be real** — use exactly the data provided. Zero placeholder/lorem ipsum text
-5. **Font:** Import `Inter` from Google Fonts as primary font throughout
-6. **Background must be `#111111` in every section** — no white or light sections anywhere
-7. **Red accent `#E63221` must appear only on:** period dots, active nav link, CTA buttons, card hover borders, scroll bar, icon hover, section number labels
-8. **Project cards must be semi-transparent glassmorphism** — not solid blocks
-9. **Resume download must trigger actual file download** — use `<a href="resume.pdf" download>` tag
-10. **Mobile responsive breakpoints:** 768px (tablet), 480px (mobile) — hamburger menu on mobile
-11. **No external JavaScript libraries** (no jQuery, no GSAP) — pure vanilla JS only
-12. **Footer must read:** `© Sanjai B. 2026 — Built with purpose.`
-13. **Page title (browser tab):** `Sanjai B | Java Full Stack Developer`
-14. **Meta description:** `Portfolio of Sanjai B — Java Full Stack Developer and AI Engineer. Fresher, Chennai.`
+What to avoid: Parallax scrolling that makes content jump. Particle systems with hundreds of moving dots (too noisy). Neon glow effects that are too bright or saturated. Animations that delay content from being readable. Any element that distracts from the content itself. Flat solid backgrounds anywhere on the page.
+
+Keep all existing structural elements from the original: left sidebar with social icons, scroll progress bar, toast container, roaming avatar, footer with copyright. Update their styling to match Spatial UI but do not remove them.
+
+The roaming avatar (the image that follows the cursor) should remain — it is a unique and recognisable feature of this specific portfolio.
 
 ---
 
----
+**OUTPUT FORMAT**
 
-# 📌 SECTION 5 — EXAMPLE / LIMITS
+Deliver one complete HTML file. Begin the output with `<!DOCTYPE html>` and end with `</html>`. No preamble, no explanation, no commentary before or after the code. The file must be complete and immediately deployable — open index.html and it works, with no missing links except the image and video files which are already present in the `image collection/` and `video collection/` folders.
 
-## 5.1 — What the Hero Should Look Like
-```
-┌──────────────────────────────────────────────────────┐
-│                                                      │
-│                                                      │
-│                    Sanjai B.                         │
-│              Java Full Stack Developer               │
-│   "Building intelligent systems. Writing clean       │
-│         code. Solving real problems."                │
-│                                                      │
-│                        ↓                            │
-└──────────────────────────────────────────────────────┘
-```
-Background: pure `#111111`. Name: 80px white bold. Period: `#E63221`.
+The file should be structured in this order inside the `<head>`: charset meta, viewport meta, title, description meta, Google Fonts link (Space Grotesk + Inter), then the full `<style>` block.
 
-## 5.2 — What a Project Card Should Look Like (Default)
-```
-┌─────────────────────────────────── 01 ┐
-│                                       │
-│  AI-Powered Harassment                │
-│  Detection System                     │
-│                                       │
-│  [Python] [OpenCV] [TensorFlow]       │
-└───────────────────────────────────────┘
-```
+Inside `<body>`: background layers, cursor elements, toast container, roaming avatar elements, left sidebar, scroll progress bar, then `<main>` with all sections in this order: hero, about, education, experience, projects, skills, certifications, achievements, resume download, contact. Then footer. Then `<script>` block.
 
-## 5.3 — What a Project Card Should Look Like (On Hover)
-```
-┌─────────────────────────────────── 01 ┐ ← red border glow
-│                                       │
-│  AI-Powered Harassment                │ ← slightly larger
-│  Detection System                     │
-│                                       │
-│  Built an AI-powered CCTV monitoring  │ ← description slides up
-│  system using Python, OpenCV,         │
-│  TensorFlow, and CNN/YOLO to detect   │
-│  harassment in real time...           │
-│                                       │
-│  [Python] [OpenCV] [TensorFlow]       │
-└───────────────────────────────────────┘
-```
+The page title in the `<head>` must be: `Sanjai B | Generative AI Engineer`
 
-## 5.4 — What the Navbar Should Look Like
-```
-Sanjai B   About  Education  Experience  Projects  Skills  Certs  Achievements  Contact   [in]
-```
-Dark blurred background. Active section link = `#E63221`. All else white.
+The meta description must be: `Portfolio of Sanjai B — Generative AI Engineer, AI/ML Engineer, LangChain and LangGraph developer. 2026 B.Tech AI & Data Science graduate, Chennai.`
 
-## 5.5 — What NOT to Do
-- ❌ Do NOT add any light/white sections
-- ❌ Do NOT add any illustrations or emojis in the main content (icons only in sidebar/contact)
-- ❌ Do NOT add any Lorem Ipsum — all text is provided
-- ❌ Do NOT add any animation libraries (AOS, GSAP, ScrollMagic)
-- ❌ Do NOT use Bootstrap grid — use CSS Flexbox and Grid
-- ❌ Do NOT add a "testimonials" section — not needed
+**PROMPT END**
 
 ---
 
----
+Two things before you paste this into Anti Gravity:
 
-# 📌 SECTION 6 — OUTPUT FORMAT
+The prompt is very long and detailed — if Anti Gravity has a character limit, paste it in two parts: everything up to the SPATIAL UI DESIGN SYSTEM section first, generate, then paste the spatial UI section as a follow-up saying "now apply this design system to the code above."
 
-The final output must be delivered as:
-
-## File Structure:
-```
-portfolio/
-├── index.html        ← Main HTML file (all sections)
-├── style.css         ← All styles (linked externally)
-├── script.js         ← All JavaScript (scroll, nav, observer)
-└── resume.pdf        ← Sanjai's resume (to be dropped in by developer)
-```
-
-## index.html Structure (in order):
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head> ... meta, title, fonts, CSS link ... </head>
-<body>
-  <!-- FIXED ELEMENTS -->
-  <nav id="navbar"> ... </nav>
-  <div id="left-sidebar"> ... </div>
-  <div id="scroll-progress-bar"> ... </div>
-
-  <!-- SECTIONS -->
-  <section id="hero"> ... </section>
-  <section id="about"> ... </section>
-  <section id="education"> ... </section>
-  <section id="experience"> ... </section>
-  <section id="projects"> ... </section>
-  <section id="skills"> ... </section>
-  <section id="certifications"> ... </section>
-  <section id="achievements"> ... </section>
-  <section id="resume"> ... </section>
-  <section id="contact"> ... </section>
-
-  <!-- FOOTER -->
-  <footer> ... </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
-```
-
-## Quality Checklist (developer must verify before delivery):
-- [ ] All 10 sections present and populated with real data
-- [ ] Navbar sticky, active link tracking works
-- [ ] Left sidebar icons visible and link correctly
-- [ ] Right scroll progress bar animates on scroll
-- [ ] All project cards have working hover expand animation
-- [ ] All section headings have red period accent
-- [ ] Smooth scroll works on all nav links
-- [ ] IntersectionObserver fade-in works on all sections
-- [ ] Resume download button works
-- [ ] Contact form is present and styled (no backend needed — static HTML)
-- [ ] Mobile responsive tested at 768px and 480px
-- [ ] No Lorem ipsum, no placeholder text anywhere
-- [ ] Browser tab shows: "Sanjai B | Java Full Stack Developer"
-- [ ] Footer reads: "© Sanjai B. 2026 — Built with purpose."
-- [ ] Zero photos or person images anywhere
-
----
-
-*Prompt authored for Sanjai B — B.Tech AI & DS, St. Joseph College of Engineering, Batch 2026*
-*Target: Java Full Stack Developer | Chennai & Bengaluru*
+After Anti Gravity generates the output, open the index.html file locally first to verify the images load correctly, then push to GitHub Pages. The images are already in your folder so they should work as long as the paths haven't changed.

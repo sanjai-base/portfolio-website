@@ -260,9 +260,11 @@ if (contactForm) {
 }
 
 // Roaming Avatar Observer Logic
-const avatar = document.getElementById('roaming-avatar');
+const avatarImg = document.getElementById('roaming-image');
+const avatarVid = document.getElementById('roaming-video');
+
 const avatarMap = {
-    'hero': 'image collection/hero-removebg-preview.png',
+    'hero': 'video collection/hero_waving.mp4',
     'about': 'hide',
     'education': 'image collection/education-removebg-preview.png',
     'experience': 'hide',
@@ -273,31 +275,43 @@ const avatarMap = {
     'contact': 'image collection/contact-removebg-preview.png'
 };
 
-if (avatar) {
+if (avatarImg && avatarVid) {
     const avatarObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 const sectionId = entry.target.id;
-                if (avatarMap[sectionId]) {
-                    // Ensure left-side isn't accidentally stuck
-                    avatar.classList.remove('left-side');
+                const asset = avatarMap[sectionId];
+
+                if (asset) {
+                    const isVideo = asset.endsWith('.mp4');
+                    const activeAvatar = isVideo ? avatarVid : avatarImg;
+                    const inactiveAvatar = isVideo ? avatarImg : avatarVid;
+
+                    // Ensure classes are cleared from both
+                    avatarImg.classList.remove('left-side', 'contact-mode');
+                    avatarVid.classList.remove('left-side', 'contact-mode');
                     
                     if (sectionId === 'contact') {
-                        avatar.classList.add('contact-mode');
-                    } else {
-                        avatar.classList.remove('contact-mode');
+                        activeAvatar.classList.add('contact-mode');
                     }
 
-                    if (avatarMap[sectionId] === 'hide') {
-                        avatar.style.opacity = '0';
+                    if (asset === 'hide') {
+                        avatarImg.style.opacity = '0';
+                        avatarVid.style.opacity = '0';
                     } else {
-                        avatar.style.opacity = '';
+                        inactiveAvatar.style.opacity = '0';
+                        
                         // Trigger pop animation
-                        avatar.classList.add('pop');
+                        activeAvatar.classList.add('pop');
                         setTimeout(() => {
-                            avatar.src = avatarMap[sectionId];
-                            avatar.classList.remove('pop');
-                        }, 150); // change image mid-pop
+                            if (!activeAvatar.src.endsWith(asset)) {
+                                activeAvatar.src = asset;
+                            }
+                            if (isVideo) activeAvatar.play();
+
+                            activeAvatar.style.opacity = '';
+                            activeAvatar.classList.remove('pop');
+                        }, 150); // change source mid-pop
                     }
                 }
             }
